@@ -1,4 +1,10 @@
+"""
+main.py
+==========
 
+Точка входа приложения. 
+Загружает токен бота и запускает его.
+"""
 import asyncio
 import logging
 from datetime import datetime, timezone

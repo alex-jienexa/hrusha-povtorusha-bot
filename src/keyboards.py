@@ -1,4 +1,10 @@
+"""
+keyboards.py
+==========
 
+Содержит внутри клавиатуры - кнопки для сообщений в Telegram, которые
+добавляются в конце сообщения.
+"""
 from aiogram.types import (
     InlineKeyboardMarkup,
     InlineKeyboardButton
