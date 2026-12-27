@@ -1,0 +1,9 @@
+# venv files
+.venv/
+.env
+
+# images folder
+img/*
+
+# database files
+*.sqlite3
